@@ -1,0 +1,16 @@
+{
+  "displayName": "Scanpy 单细胞分析",
+  "shortDescription": "使用 Scanpy 分析单细胞 RNA 测序数据",
+  "longDescription": "使用 Scanpy 和 AnnData 在本地开展单细胞分析，包括 10X 和 h5ad 数据导入、质量控制、归一化、特征选择、嵌入、聚类、标记基因分析和伪批量数据准备。完整保留随附脚本、参考资料和资产。",
+  "developerName": "K-Dense Inc.；WestSen2 移植至 Kimi",
+  "tryPrompts": [
+    "为这份单细胞数据集构建 Scanpy 工作流，完成质量检查、归一化、聚类和注释。",
+    "审查这份 h5ad 分析计划，指出合适的 Scanpy 步骤和检查输出。"
+  ],
+  "skillOverrides": {
+    "scanpy": {
+      "displayName": "Scanpy 单细胞分析",
+      "description": "使用 Scanpy 分析单细胞 RNA 测序数据"
+    }
+  }
+}

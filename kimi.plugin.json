@@ -1,0 +1,38 @@
+{
+  "$schema": "https://catalog.msh.team/misc/kimi.plugin.schema.json",
+  "name": "scanpy",
+  "version": "0.1.0",
+  "description": "Build reproducible single-cell RNA-seq workflows with Scanpy, from ingestion and quality control through clustering and marker analysis.",
+  "keywords": [
+    "Scanpy",
+    "single-cell",
+    "RNA-seq",
+    "AnnData",
+    "bioinformatics"
+  ],
+  "author": "K-Dense Inc.; Kimi port by WestSen2",
+  "license": "MIT",
+  "skillInstructions": "",
+  "interface": {
+    "displayName": "Scanpy Single-Cell Analysis",
+    "shortDescription": "Analyze single-cell RNA-seq data with Scanpy",
+    "longDescription": "Use Scanpy and AnnData for local single-cell analysis, including 10X and h5ad ingestion, quality control, normalization, feature selection, embeddings, clustering, marker genes, and pseudobulk preparation. Preserve bundled scripts, references, and assets.",
+    "developerName": "K-Dense Inc.; Kimi port by WestSen2",
+    "websiteURL": "https://github.com/K-Dense-AI/scientific-agent-skills/tree/main/skills/scanpy",
+    "iconUrl": "",
+    "category": "DEVELOPER",
+    "defaultLocale": "en-US",
+    "locales": "./locales/",
+    "tryPrompts": [
+      "Build a Scanpy workflow to quality-check, normalize, cluster, and annotate this single-cell dataset.",
+      "Review this h5ad analysis plan and identify the appropriate Scanpy steps and diagnostic outputs."
+    ],
+    "skillOverrides": {
+      "scanpy": {
+        "displayName": "Scanpy Single-Cell Analysis",
+        "description": "Analyze single-cell RNA-seq data with Scanpy"
+      }
+    }
+  },
+  "skills": "./skills/"
+}
